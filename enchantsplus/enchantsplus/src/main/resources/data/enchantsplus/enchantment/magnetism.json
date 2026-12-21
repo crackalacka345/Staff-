@@ -1,0 +1,21 @@
+{
+  "description": {
+    "translate": "enchantment.enchantsplus.magnetism"
+  },
+  "supported_items": "#enchantsplus:enchantable/mining_tools",
+  "weight": 4,
+  "max_level": 2,
+  "min_cost": {
+    "base": 8,
+    "per_level_above_first": 8
+  },
+  "max_cost": {
+    "base": 28,
+    "per_level_above_first": 8
+  },
+  "anvil_cost": 2,
+  "slots": [
+    "mainhand"
+  ],
+  "effects": {}
+}

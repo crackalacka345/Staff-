@@ -1,0 +1,21 @@
+{
+  "description": {
+    "translate": "enchantment.enchantsplus.prospector"
+  },
+  "supported_items": "#minecraft:pickaxes",
+  "weight": 3,
+  "max_level": 3,
+  "min_cost": {
+    "base": 8,
+    "per_level_above_first": 8
+  },
+  "max_cost": {
+    "base": 28,
+    "per_level_above_first": 8
+  },
+  "anvil_cost": 4,
+  "slots": [
+    "mainhand"
+  ],
+  "effects": {}
+}

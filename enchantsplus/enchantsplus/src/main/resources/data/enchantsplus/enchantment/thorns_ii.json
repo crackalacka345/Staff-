@@ -1,0 +1,21 @@
+{
+  "description": {
+    "translate": "enchantment.enchantsplus.thorns_ii"
+  },
+  "supported_items": "#minecraft:enchantable/armor",
+  "weight": 3,
+  "max_level": 5,
+  "min_cost": {
+    "base": 8,
+    "per_level_above_first": 8
+  },
+  "max_cost": {
+    "base": 28,
+    "per_level_above_first": 8
+  },
+  "anvil_cost": 4,
+  "slots": [
+    "armor"
+  ],
+  "effects": {}
+}
